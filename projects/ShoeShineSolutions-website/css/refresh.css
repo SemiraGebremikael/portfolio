@@ -60,3 +60,74 @@ footer{--panel:#44271b;border:0;padding:0 0 24px;display:block}
 .profiles a:hover,.profiles a:focus-visible{background:#ffffff24;color:white;outline-color:white}
 .credits{padding:20px 0;display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
 @media(max-width:550px){.profiles,.profiles a{width:100%}}
+[hidden]{display:none!important}
+:root{--surface:color-mix(in srgb,var(--accent) 6%,var(--paper))}
+button,input,textarea,select{font:inherit;color:inherit;max-width:100%;accent-color:var(--accent)}
+button{cursor:pointer;background:none;border:0}
+button.button{border:none}
+input[type=text],input[type=search],select,textarea{border:1px solid var(--line);border-radius:11px;padding:12px 15px;background:var(--paper);width:100%}
+button:not(.button):hover{background-color:var(--surface)}
+button:focus-visible,a:focus-visible{outline-offset:3px}
+header{gap:16px}
+nav a{padding:9px 0}
+nav a:last-child{padding:8px 15px;border:1px solid var(--line);border-radius:30px}
+.hero>*{min-width:0}
+.hero a.button,.button{font-weight:bold;font-size:1rem}
+.hero h1{letter-spacing:-.055em}
+.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.between{justify-content:space-between}
+article{min-width:0}
+label{cursor:pointer}
+.progress{display:block;height:8px;background:var(--line);border-radius:6px;overflow:hidden}
+.progress i{display:block;height:100%;background:var(--accent);transition:width .25s}
+.tag{font-size:.8rem;font-weight:bold;display:inline-block;padding:6px 12px;border-radius:20px;background:var(--surface)}
+@media(max-width:850px){
+ nav{gap:8px 15px}header{padding:12px 0}
+ nav a{padding:6px 0}
+ h1,h2,h3{overflow-wrap:anywhere}
+}
+@media(max-width:600px){
+ body{font-size:16px}
+ nav{width:100%;font-size:.83rem}
+ header{gap:8px}
+ .hero p{font-size:1rem}
+}
+@media(max-width:800px){
+ header{position:relative;gap:6px;min-height:92px}
+ header .brand{max-width:calc(100% - 104px);font-size:clamp(.94rem,4.35vw,1.3rem)}
+ header .brand img{max-width:42px}
+ header .brand img[alt=EduEmpire]{max-width:78px}
+ header nav{width:100%;justify-content:space-between;font-size:clamp(.76rem,3.35vw,.92rem);gap:4px 8px}
+ header nav a:last-child{position:absolute;right:0;top:17px;font-size:.81rem;padding:7px 10px}
+}
+:root{--paper:#f9f6f0;--accent:#87391b;--ink:#30251e}
+.brand{font-family:Georgia;font-size:1.45rem}
+.hero{padding:38px 0 50px;grid-template-columns:1fr 1fr;gap:6%}
+.photo{position:relative;align-self:stretch}
+.photo img{height:100%;width:100%;position:absolute;inset:0;border-radius:200px 18px 18px 18px}
+.photo span{position:absolute;bottom:22px;left:22px;padding:8px 18px;background:var(--paper);border-radius:24px;font-size:.82rem;font-weight:bold}
+.consult{padding:24px 0}
+.hero h1{font-size:clamp(3rem,5.3vw,5rem);font-weight:normal}
+.hero em{color:var(--accent)}
+.hero p{font-size:1.05rem}
+#care{display:grid;max-width:455px;gap:10px}
+#care fieldset{margin:8px 0;padding:0;border:0;min-width:0;display:flex;flex-wrap:wrap;gap:6px}
+#care legend,#care label[for]{font-size:.87rem;font-weight:bold}
+#care legend{margin-bottom:10px}
+#care fieldset label{position:relative;flex:1}
+#care input{position:absolute;opacity:0}
+#care span{border:1px solid var(--line);border-radius:9px;padding:10px 6px;display:block;font-size:.93rem;text-align:center}
+#care input:checked+span{background:#f6e5d7;color:var(--accent);border-color:var(--accent);font-weight:bold}
+#care input:focus-visible+span{outline:2px solid var(--accent)}
+#care select{background:white}
+#care button{margin-top:10px;border-radius:10px}
+#routine{background:#eee7dd;padding:5%;border-radius:24px}
+.steps{padding:24px;background:white;border-radius:15px}
+#restart{text-decoration:underline;font-size:.9rem}
+.progress{margin:16px 0}
+#steps label{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+#steps input{flex-shrink:0}
+#steps input:checked+span{text-decoration:line-through;color:#756e69}
+#Services article{padding:24px;border:0;background:#eee7dd;border-radius:16px}
+#materials img{background:#efeae1}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:0;padding:20px 0}.photo{height:clamp(180px,55vw,300px)}.photo img{border-radius:80px 14px 14px 14px}.photo span{left:12px;bottom:12px;font-size:.72rem}.hero h1{font-size:clamp(2.4rem,9vw,4rem)}.consult{padding-bottom:32px}.steps{padding:16px}}

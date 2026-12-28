@@ -60,3 +60,72 @@ footer{--panel:#1c2944;border:0;padding:0 0 24px;display:block}
 .profiles a:hover,.profiles a:focus-visible{background:#ffffff24;color:white;outline-color:white}
 .credits{padding:20px 0;display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
 @media(max-width:550px){.profiles,.profiles a{width:100%}}
+[hidden]{display:none!important}
+:root{--surface:color-mix(in srgb,var(--accent) 6%,var(--paper))}
+button,input,textarea,select{font:inherit;color:inherit;max-width:100%;accent-color:var(--accent)}
+button{cursor:pointer;background:none;border:0}
+button.button{border:none}
+input[type=text],input[type=search],select,textarea{border:1px solid var(--line);border-radius:11px;padding:12px 15px;background:var(--paper);width:100%}
+button:not(.button):hover{background-color:var(--surface)}
+button:focus-visible,a:focus-visible{outline-offset:3px}
+header{gap:16px}
+nav a{padding:9px 0}
+nav a:last-child{padding:8px 15px;border:1px solid var(--line);border-radius:30px}
+.hero>*{min-width:0}
+.hero a.button,.button{font-weight:bold;font-size:1rem}
+.hero h1{letter-spacing:-.055em}
+.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.between{justify-content:space-between}
+article{min-width:0}
+label{cursor:pointer}
+.progress{display:block;height:8px;background:var(--line);border-radius:6px;overflow:hidden}
+.progress i{display:block;height:100%;background:var(--accent);transition:width .25s}
+.tag{font-size:.8rem;font-weight:bold;display:inline-block;padding:6px 12px;border-radius:20px;background:var(--surface)}
+@media(max-width:850px){
+ nav{gap:8px 15px}header{padding:12px 0}
+ nav a{padding:6px 0}
+ h1,h2,h3{overflow-wrap:anywhere}
+}
+@media(max-width:600px){
+ body{font-size:16px}
+ nav{width:100%;font-size:.83rem}
+ header{gap:8px}
+ .hero p{font-size:1rem}
+}
+@media(max-width:800px){
+ header{position:relative;gap:6px;min-height:92px}
+ header .brand{max-width:calc(100% - 104px);font-size:clamp(.94rem,4.35vw,1.3rem)}
+ header .brand img{max-width:42px}
+ header .brand img[alt=EduEmpire]{max-width:78px}
+ header nav{width:100%;justify-content:space-between;font-size:clamp(.76rem,3.35vw,.92rem);gap:4px 8px}
+ header nav a:last-child{position:absolute;right:0;top:17px;font-size:.81rem;padding:7px 10px}
+}
+:root{--paper:#0e1016;--ink:#f6f7f9;--line:#34363f}
+.hero{background:radial-gradient(ellipse at 80% 60%,#223b3b,transparent 58%);grid-template-columns: .87fr 1.13fr;gap:4%;padding:80px 0}
+.hero h1{font-size:clamp(3.1rem,7vw,6.6rem);line-height:.98}
+.hero em{color:var(--accent);font-style:normal}
+.hero small,.brief small,#builder small,.browserbar,.selector{font-family:monospace}
+.hero p,.hint{color:#c6c9d0}
+.stage{background:radial-gradient(#ffffff23 1px,transparent 1.3px) 0 0/14px 14px;padding:6%;border:1px solid #49545a;border-radius:20px}
+.screen{background:#242934;border-radius:12px;overflow:hidden;box-shadow:0 12px 24px #0005}
+.browserbar{display:flex;justify-content:space-between;font-size:12px;padding:11px 15px}
+#mock{background:var(--tone);color:#11151d;padding:5%;transition:background .3s}
+#brandName,#clientSummary{overflow-wrap:anywhere;max-width:85%}
+.mockBody{display:grid;grid-template-columns:1fr 1fr;align-items:center;margin-top:1rem}
+.mockBody strong{font-size:clamp(1.3rem,2.7vw,2.4rem);line-height:1;letter-spacing:-.05em;display:block}
+#mockCTA{display:inline-block;background:#11151d;color:white;border-radius:24px;padding:8px 12px;font-size:.73rem;margin-top:1rem}
+.mockBody svg{width:100%;color:var(--tone)}
+.selector{margin-top:24px}
+#themes button,#choices button{width:32px;height:32px;border-radius:100%}
+#themes [aria-pressed=true],#choices [aria-pressed=true]{outline:2px solid white;outline-offset:3px}
+#builder{gap:5%;align-items:center}
+#builder label{font-size:.92rem;display:block}
+#builder input:not([type=checkbox]),#builder select{margin-top:8px;width:100%}
+.fields{margin:18px 0}
+fieldset{border:0;padding:0;margin:0}
+fieldset label{padding:5px 0}
+.brief{background:#191d27;padding:9%;border:1px solid var(--line);border-radius:18px}
+.brief h3{font-size:2.5rem}
+.hint{font-size:.8rem;margin:14px 0 0}
+#Portfolio img{border-radius:16px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:44px 0;gap:34px}.hero h1{font-size:clamp(3rem,12vw,5rem)}.fields{gap:12px}.mockBody strong{font-size:5.7vw}#builder{gap:24px}.stage{padding:4%}.selector{font-size:13px}#mockCTA{font-size:.62rem;padding:6px 8px}}

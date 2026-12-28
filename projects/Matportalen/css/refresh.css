@@ -60,3 +60,72 @@ footer{--panel:#193f32;border:0;padding:0 0 24px;display:block}
 .profiles a:hover,.profiles a:focus-visible{background:#ffffff24;color:white;outline-color:white}
 .credits{padding:20px 0;display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
 @media(max-width:550px){.profiles,.profiles a{width:100%}}
+[hidden]{display:none!important}
+:root{--surface:color-mix(in srgb,var(--accent) 6%,var(--paper))}
+button,input,textarea,select{font:inherit;color:inherit;max-width:100%;accent-color:var(--accent)}
+button{cursor:pointer;background:none;border:0}
+button.button{border:none}
+input[type=text],input[type=search],select,textarea{border:1px solid var(--line);border-radius:11px;padding:12px 15px;background:var(--paper);width:100%}
+button:not(.button):hover{background-color:var(--surface)}
+button:focus-visible,a:focus-visible{outline-offset:3px}
+header{gap:16px}
+nav a{padding:9px 0}
+nav a:last-child{padding:8px 15px;border:1px solid var(--line);border-radius:30px}
+.hero>*{min-width:0}
+.hero a.button,.button{font-weight:bold;font-size:1rem}
+.hero h1{letter-spacing:-.055em}
+.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.between{justify-content:space-between}
+article{min-width:0}
+label{cursor:pointer}
+.progress{display:block;height:8px;background:var(--line);border-radius:6px;overflow:hidden}
+.progress i{display:block;height:100%;background:var(--accent);transition:width .25s}
+.tag{font-size:.8rem;font-weight:bold;display:inline-block;padding:6px 12px;border-radius:20px;background:var(--surface)}
+@media(max-width:850px){
+ nav{gap:8px 15px}header{padding:12px 0}
+ nav a{padding:6px 0}
+ h1,h2,h3{overflow-wrap:anywhere}
+}
+@media(max-width:600px){
+ body{font-size:16px}
+ nav{width:100%;font-size:.83rem}
+ header{gap:8px}
+ .hero p{font-size:1rem}
+}
+@media(max-width:800px){
+ header{position:relative;gap:6px;min-height:92px}
+ header .brand{max-width:calc(100% - 104px);font-size:clamp(.94rem,4.35vw,1.3rem)}
+ header .brand img{max-width:42px}
+ header .brand img[alt=EduEmpire]{max-width:78px}
+ header nav{width:100%;justify-content:space-between;font-size:clamp(.76rem,3.35vw,.92rem);gap:4px 8px}
+ header nav a:last-child{position:absolute;right:0;top:17px;font-size:.81rem;padding:7px 10px}
+}
+:root{--paper:#fbf9f1;--ink:#163c30;--accent:#18533a}
+.brand{font: bold 1.65rem Georgia;letter-spacing:-.04em}
+.hero{isolation:isolate;position:relative;display:block;padding:6% 5%;margin-top:24px;overflow:hidden;border-radius:26px;color:white;background:#163c30}
+.hero img,.hero:before{position:absolute;inset:0;height:100%;width:100%;max-height:none;z-index:-2;border-radius:0}
+.hero:before{content:'';background:linear-gradient(90deg,rgba(8,32,24,.94),rgba(8,32,24,.72) 36%,rgba(8,32,24,.04) 90%);z-index:-1}
+.hero small{color:#e6f4bd}
+.hero h1{max-width:13ch;font-size:clamp(3rem,5.6vw,5.4rem)}
+.hero p{max-width:37ch}
+.hero a.button{background:#e2f2a4;color:#153a29}
+#star{border:1px solid #fff9;border-radius:28px;padding:12px 18px;font-weight:bold;background:#11241977}
+#artiklar{border:0;padding-top:44px}
+#artiklar h2{font-size:clamp(2rem,4vw,2.7rem);margin-bottom:20px}
+.toolbar{display:grid;grid-template-columns:1fr .44fr auto;gap:12px}
+.toolbar input,.toolbar select,.toolbar button{border:1px solid var(--line);border-radius:26px;padding:12px 19px;background:white}
+.toolbar [aria-pressed=true],.toolbar button:hover{background:var(--accent);color:white}
+#matches{margin:12px 0 24px;font-size:.92rem}
+article{position:relative;background:white;border-radius:20px;overflow:hidden;border:1px solid #e7e6dc;padding:0 0 12px}
+article img{border-radius:0}
+article small,article h3,article p{margin:12px 20px}
+article button{position:absolute;top:15px;right:15px;background:white;color:#943128;border-radius:50%;font-size:26px;width:46px;height:46px;line-height:1}
+#recept .split>div:first-child{background:#e9efdb;padding:6%;border-radius:18px}
+#recept ul{list-style:none;padding:0}
+#recept label{display:flex;align-items:center;gap:10px}
+#recept input:checked+span{text-decoration:line-through}
+#recept select{width:auto}
+#clearCart{text-decoration:underline}
+#recept ol li{padding-left:6px;margin-bottom:22px}
+#recept ol li::marker{font:bold 1.35rem Georgia}
+@media(max-width:800px){.hero{padding:42px 6%}.hero:before{background:#061f17a3}.hero h1{font-size:clamp(2.1rem,9vw,4rem)}.hero .actions{gap:10px}.hero a.button,#star{padding:11px 14px;font-size:.9rem}.toolbar{grid-template-columns:1fr}.toolbar select{width:100%}}

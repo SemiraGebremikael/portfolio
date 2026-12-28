@@ -67,3 +67,70 @@ header{padding:12px 0}
 .lesson{max-width:390px;margin-bottom:24px;max-height:210px;object-fit:contain;object-position:left}
 article img{object-fit:contain;background:white;border-radius:12px}
 .intro{align-items:center}
+[hidden]{display:none!important}
+:root{--surface:color-mix(in srgb,var(--accent) 6%,var(--paper))}
+button,input,textarea,select{font:inherit;color:inherit;max-width:100%;accent-color:var(--accent)}
+button{cursor:pointer;background:none;border:0}
+button.button{border:none}
+input[type=text],input[type=search],select,textarea{border:1px solid var(--line);border-radius:11px;padding:12px 15px;background:var(--paper);width:100%}
+button:not(.button):hover{background-color:var(--surface)}
+button:focus-visible,a:focus-visible{outline-offset:3px}
+header{gap:16px}
+nav a{padding:9px 0}
+nav a:last-child{padding:8px 15px;border:1px solid var(--line);border-radius:30px}
+.hero>*{min-width:0}
+.hero a.button,.button{font-weight:bold;font-size:1rem}
+.hero h1{letter-spacing:-.055em}
+.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.between{justify-content:space-between}
+article{min-width:0}
+label{cursor:pointer}
+.progress{display:block;height:8px;background:var(--line);border-radius:6px;overflow:hidden}
+.progress i{display:block;height:100%;background:var(--accent);transition:width .25s}
+.tag{font-size:.8rem;font-weight:bold;display:inline-block;padding:6px 12px;border-radius:20px;background:var(--surface)}
+@media(max-width:850px){
+ nav{gap:8px 15px}header{padding:12px 0}
+ nav a{padding:6px 0}
+ h1,h2,h3{overflow-wrap:anywhere}
+}
+@media(max-width:600px){
+ body{font-size:16px}
+ nav{width:100%;font-size:.83rem}
+ header{gap:8px}
+ .hero p{font-size:1rem}
+}
+@media(max-width:800px){
+ header{position:relative;gap:6px;min-height:92px}
+ header .brand{max-width:calc(100% - 104px);font-size:clamp(.94rem,4.35vw,1.3rem)}
+ header .brand img{max-width:42px}
+ header .brand img[alt=EduEmpire]{max-width:78px}
+ header nav{width:100%;justify-content:space-between;font-size:clamp(.76rem,3.35vw,.92rem);gap:4px 8px}
+ header nav a:last-child{position:absolute;right:0;top:17px;font-size:.81rem;padding:7px 10px}
+}
+:root{--paper:#f8f9ff;--accent:#503fc6;--ink:#191a43}
+header{padding:6px 0}
+.hero{margin:28px 0 0;padding:52px 5% 68px;background:linear-gradient(115deg,#ecebff,#e1e6ff);border-radius:32px;gap:4%}
+.hero h1{font-size:clamp(2.6rem,5.6vw,5rem)}
+.hero em{color:var(--accent);font-family:Georgia}
+.hero small{letter-spacing:.09em}
+.cover{position:relative}
+.cover img{height:365px;border-radius:24px;object-position:55% center}
+.score{position:absolute;left:-18px;bottom:-32px;padding:17px 22px;display:flex;gap:16px;align-items:center;background:white;border-radius:19px;box-shadow:0 12px 36px #16145320;font-size:.86rem}
+.score strong{font-size:1.04rem}
+.ring{display:grid;place-items:center;position:relative;isolation:isolate;width:66px;height:66px;border-radius:50%;background:conic-gradient(var(--accent) var(--value,0%),#eceaff 0);font-weight:bold}
+.ring:before{content:'';position:absolute;inset:6px;border-radius:inherit;background:white;z-index:-1}
+#courses{border:0}
+#courses article{position:relative;border:1px solid #e2e4fa;box-shadow:0 8px 22px #20245f09;padding:20px;display:flex;flex-direction:column}
+#courses .tag{align-self:start;margin-bottom:12px;color:var(--accent)}
+#courses img{order:-1;aspect-ratio:2;object-fit:cover}
+#courses a{margin-top:auto;font-weight:bold}
+[id^=lesson-]{background:white;padding:clamp(20px,4vw,48px);border:1px solid var(--line);border-radius:22px;margin:26px auto;max-width:900px}
+.lesson{float:right;width:30%;margin-left:20px}
+.quiz{clear:both;padding:22px;background:#f2f1ff;border-radius:16px;margin:25px 0}
+.quiz button,.jumps a{border:1px solid var(--line);background:white;padding:9px 15px;border-radius:12px;text-decoration:none}
+.quiz [data-result=right]{background:#d6fbe8;color:#135331}
+.quiz [data-result=wrong]{background:#ffe5dd;color:#88200a}
+.quiz p{margin:12px 0 0}
+.jumps{margin-top:20px}
+.noteStatus{font-size:.86rem}
+@media(max-width:800px){.hero{padding:32px 6% 60px}.score{left:5px;padding:12px;gap:8px}.cover img{height:260px}.lesson{float:none;width:100%;margin-left:0}}
